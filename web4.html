@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Website</title>
+
+  <!-- CSS inside the same file -->
+  <style>
+
+    /* Desktop Styles */
+    body {
+      margin: 0;
+      font-family: Arial;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      padding: 20px;
+      background: #333;
+      color: white;
+    }
+
+    .menu {
+      display: flex;
+      gap: 20px;
+      list-style: none;
+    }
+
+    .container {
+      display: flex;
+      padding: 20px;
+    }
+
+    .left, .right {
+      width: 50%;
+      padding: 20px;
+      background: #eee;
+      margin: 10px;
+    }
+
+    /* Mobile Styles */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .menu {
+        flex-direction: column;
+      }
+
+      .container {
+        flex-direction: column;
+      }
+
+      .left, .right {
+        width: 100%;
+        margin: 5px 0;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header class="navbar">
+    <h1>My Website</h1>
+    <nav>
+      <ul class="menu">
+        <li>Home</li>
+        <li>About</li>
+        <li>Contact</li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="container">
+    <div class="left">Left Column Content</div>
+    <div class="right">Right Column Content</div>
+  </section>
+
+</body>
+</html>
